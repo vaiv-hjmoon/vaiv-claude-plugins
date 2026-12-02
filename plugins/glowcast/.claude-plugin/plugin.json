@@ -1,0 +1,8 @@
+{
+  "name": "glowcast",
+  "displayName": "Glowcast",
+  "version": "0.1.0",
+  "description": "Instagram·TikTok·Reddit 기반 글로벌 뷰티 트렌드 분석",
+  "author": { "name": "VAIV" },
+  "homepage": "https://mcp.whotag.ai"
+}

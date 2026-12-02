@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glowcast": {
+      "type": "http",
+      "url": "https://mcp.whotag.ai/glowcast/mcp"
+    }
+  }
+}
